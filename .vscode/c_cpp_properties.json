@@ -1,0 +1,21 @@
+{
+  "configurations": [
+    {
+      "name": "Linux",
+      "includePath": [
+        "${workspaceFolder}/optixrt",
+        "${workspaceFolder}/sdk/optix/include",
+        "/python/pyenv/lib/python3.10/site-packages/torch/include",
+        "/python/pyenv/lib/python3.10/site-packages/torch/include/torch/csrc/api/include",
+        "/usr/include/python3.10",
+        "/usr/local/cuda/include"
+      ],
+      "defines": [],
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "c17",
+      "cppStandard": "gnu++17",
+      "intelliSenseMode": "linux-gcc-x64"
+    }
+  ],
+  "version": 4
+}

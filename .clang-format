@@ -1,0 +1,10 @@
+BasedOn: Visual Studio
+IndentWidth: 4
+ColumnLimit: 120
+SkipMacroDefinitionBody: true
+AlignAfterOpenBracket: BlockIndent
+BinPackArguments: false
+BinPackParameters: false
+AllowAllParametersOfDeclarationOnNextLine: false
+PenaltyReturnTypeOnItsOwnLine: 1000
+PenaltyBreakAssignment: 1000
